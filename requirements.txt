@@ -1,0 +1,30 @@
+gradio
+Pillow
+pyyaml
+transformers
+pymilvus>=2.5.0
+milvus
+numpy
+matplotlib
+requests
+timm
+tqdm 
+# PyMuPDF>=1.23.0 
+opencv-python>=4.8.0
+python-docx>=0.8.11
+python-pptx>=0.6.21
+openpyxl>=3.1.2
+markdown>=3.4.4
+beautifulsoup4>=4.12.2
+
+# introduce MinerU for PDF parser
+python-dotenv
+openai
+loguru
+mineru[core]>=2.1.9
+doclayout_yolo
+ultralytics
+rapid-table<2
+# xinference>=1.8.0
+jieba
+aiohttp

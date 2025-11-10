@@ -1,0 +1,4 @@
+data_dir: ./database_milvus/val2017  # 数据路径
+caption_file: ./database_milvus/captions_val2017.json  # caption标注文件
+search_model: siglip  # 搜索模型
+model: openai/clip-vit-base-patch32  # 模型名称
